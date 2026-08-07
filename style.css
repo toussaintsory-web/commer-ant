@@ -333,11 +333,21 @@ ul {
 .logos {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 4rem;
     margin-top: 1.5rem;
     font-size: 2.5rem;
     color: var(--text-muted);
     opacity: 0.6;
+}
+
+.partner-logo, .partner-svg {
+    height: 0.75em;
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    color: currentColor;
 }
 
 /* =========================================
